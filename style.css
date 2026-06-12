@@ -1,0 +1,100 @@
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* CORPO */
+body{
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+/* ÁREA PRINCIPAL */
+.container{
+    width:90%;
+    margin:0 5%;
+    background-color: white;
+}
+
+/* TOPO */
+header{
+    display:flex;
+    height:180px;
+    border: 1px ;
+}
+ /* LOGO */
+ .logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+ }
+.logo{
+    width:20%;
+    background:#dc0c66;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+}
+
+/* BANNER */
+.banner{
+    width:100%;
+    background:#dc0c66;
+    color:rgb(255, 254, 254); 
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+}
+
+/* MENU */
+nav{
+    margin-top:0%;
+    background:#222;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav li{
+    flex:1;
+}
+
+nav a{
+    display:block;
+    padding:15px;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+}
+
+nav a:hover{
+    background:#444;
+}
+
+/* CONTEÚDO */
+main{
+    min-height:500px;
+    padding:30px;
+}
+
+section{
+    margin-bottom:30px;
+}
+
+/* RODAPÉ */
+footer{
+    background:#dc0c66;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
